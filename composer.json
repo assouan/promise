@@ -1,0 +1,18 @@
+{
+    "name": "assouan/promise",
+    "description": "Fiber-based promises and async helpers for the A PHP libraries.",
+    "type": "library",
+    "license": "proprietary",
+    "require": {
+        "php": ">=8.4"
+    },
+    "autoload": {
+        "psr-4": {
+            "A\\": "src/A/"
+        },
+        "files": [
+            "src/A/functions/async.php",
+            "src/A/functions/await.php"
+        ]
+    }
+}
