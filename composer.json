@@ -14,5 +14,10 @@
             "src/A/functions/async.php",
             "src/A/functions/await.php"
         ]
+    },
+    "extra": {
+        "branch-alias": {
+            "dev-main": "0.1.x-dev"
+        }
     }
 }
